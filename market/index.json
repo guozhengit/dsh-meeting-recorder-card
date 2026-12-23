@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "title": {
+    "en": "guozhengit DSH plugins",
+    "zh": "guozhengit 的 DSH 插件"
+  },
+  "description": {
+    "en": "Community DSH plugin index maintained by guozhengit.",
+    "zh": "guozhengit 维护的 DSH 社区插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "audio": {
+        "title": {
+          "en": "Audio and meetings",
+          "zh": "音频与会议"
+        }
+      }
+    },
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-meeting-recorder-card",
+      "title": {
+        "en": "Meeting recorder card",
+        "zh": "会议录音卡"
+      },
+      "description": {
+        "en": "Record from the microphone or import audio in a DSH sidebar page, transcribe offline on this machine (Qwen3-ASR / faster-whisper), and download transcript TXT plus meeting minutes MD/DOCX.",
+        "zh": "DSH 左侧栏页面插件：本机麦克风录音或导入音频，离线转写（Qwen3-ASR / faster-whisper），可下载转写稿 TXT 与会议纪要 MD/DOCX。"
+      },
+      "icon": "https://raw.githubusercontent.com/guozhengit/dsh-meeting-recorder-card/main/icon.svg",
+      "author": "guozhengit",
+      "homepage": "https://github.com/guozhengit/dsh-meeting-recorder-card",
+      "repository": {
+        "url": "https://github.com/guozhengit/dsh-meeting-recorder-card"
+      },
+      "metadata": {
+        "category": "audio",
+        "keywords": [
+          "meeting",
+          "recorder",
+          "asr",
+          "transcription",
+          "offline"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797999429,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/guozhengit/dsh-meeting-recorder-card",
+            "commit": "6b9ef2692d1f2642e91994e53f3e91d35d59d266"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
