@@ -1,0 +1,18 @@
+# 会议录音卡 — dual-half bundle patch
+# inject: ['connection'] 是行级服务声明：loader 等 connection 就绪才挂载本行，
+# 否则冷启动时 ctx.get('connection') 为 undefined，6 条 API 路由永不注册（404）。
+- insert:
+    - id: meeting-recorder
+      name: 'dsh-meeting-recorder-card'
+      inject: ['connection']
+      config:
+        dataDir: null
+        pipelineCommand: null
+        pipelineArgs:
+          - '{audio}'
+          - '{transcript}'
+          - '{outMd}'
+          - '{outDocx}'
+        pipelineTimeoutMs: 7200000
+        maxRecordingBytes: 268435456
+        maxDurationSeconds: 7200

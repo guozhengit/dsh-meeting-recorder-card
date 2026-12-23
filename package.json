@@ -1,0 +1,59 @@
+{
+  "name": "dsh-meeting-recorder-card",
+  "version": "1.0.0",
+  "description": "会议录音卡：DSH 侧栏页面插件 — 本机麦克风录音或导入音频，离线转写并生成会议纪要（TXT / MD / DOCX）。",
+  "license": "MIT",
+  "author": "guozhengit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guozhengit/dsh-meeting-recorder-card.git"
+  },
+  "homepage": "https://github.com/guozhengit/dsh-meeting-recorder-card#readme",
+  "bugs": {
+    "url": "https://github.com/guozhengit/dsh-meeting-recorder-card/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "meeting",
+    "recorder",
+    "asr",
+    "transcription",
+    "offline",
+    "whisper",
+    "qwen3-asr"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "pipeline"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
