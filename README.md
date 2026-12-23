@@ -49,6 +49,10 @@ DeepSeek Harness（DSH）的左侧栏页面插件：**本机麦克风录音 / �
 
   （`plugin_manager install_bundle` 的 `target` 传这个 spec；等价于 `pnpm add git+…`）
 - **npm**：如已发布到 npm，可在 Plugins 页搜索/安装包名 `dsh-meeting-recorder-card`。
+- **DSH 插件市场索引（Discover）**：本仓库自带 format-1 索引 `market/index.json`，在
+  **Plugins → Discover** 添加索引源即可搜到并安装：
+  - 直接 JSON：`https://raw.githubusercontent.com/guozhengit/dsh-meeting-recorder-card/main/market/index.json`
+  - 或 Git 源：`git+https://github.com/guozhengit/dsh-meeting-recorder-card.git?path=market%2Findex.json`
 
 安装后左侧栏会出现「会议录音卡」入口；未配置流水线前页面顶部会提示「未配置本地转写流水线」。
 
