@@ -3,7 +3,7 @@
 DeepSeek Harness（DSH）的左侧栏页面插件：**本机麦克风录音 / 导入音频 → 离线转写 → 会议纪要（TXT · MD · DOCX）**。
 录音、转写、纪要全过程在本机完成，音频不会离开这台电脑。
 
-- 适用：DSH `^0.3.0-rc.4`（`engines.dsh` 已声明）
+- 适用：DSH `^0.4.0-alpha.1`（`engines.dsh` 已声明；1.0.0 仅支持 `^0.3.0-rc.4`）
 - 形态：dual-half bundle（`index.js` 宿主端 + `client.js` 浏览器端 + `cordis.patch.yml`）
 - 许可证：MIT
 

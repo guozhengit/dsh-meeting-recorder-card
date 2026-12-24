@@ -1,6 +1,6 @@
 {
   "name": "dsh-meeting-recorder-card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "会议录音卡：DSH 侧栏页面插件 — 本机麦克风录音或导入音频，离线转写并生成会议纪要（TXT / MD / DOCX）。",
   "license": "MIT",
   "author": "guozhengit",
@@ -42,7 +42,7 @@
     "pipeline"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-alpha.1"
   },
   "dsh": {
     "bundle": {
