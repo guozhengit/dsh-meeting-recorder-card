@@ -59,6 +59,18 @@
           "engines": {
             "dsh": "^0.3.0-rc.4"
           }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1798093849,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/guozhengit/dsh-meeting-recorder-card",
+            "commit": "aa3dc3902cf747ae1ab78838bb8c7e9ce50a57e4"
+          },
+          "engines": {
+            "dsh": "^0.4.0-alpha.1"
+          }
         }
       ]
     }
